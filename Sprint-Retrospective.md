@@ -1,5 +1,8 @@
-# Sprint 1 Retrospective (10/04/2024)
-Participants: Aminah, Amna, Kleant
+# Sprint 1 Retrospective (10/03/2024)
+
+**Date:** 10/03/2024
+
+**Participants:** Aminah, Amna, Kleant
 
 **What Went Well:**
 * Successfully set up the project with the desired tech stack.
@@ -13,7 +16,10 @@ Participants: Aminah, Amna, Kleant
 * Ensure the app works seamlessly on both iOS and Android. 
 * Allocate more time to complete features before deadlines to avoid last-minute issues.
 
-# Sprint 2 Retrospective (10/25/2024)
+# Sprint 2 Retrospective (10/24/2024)
+
+**Date:** 10/24/2024
+
 Participants: Aminah, Amna, Kleant
 
 **What Went Well:**
@@ -29,6 +35,9 @@ Participants: Aminah, Amna, Kleant
 * Research and select APIs during planning to save time during development.
 
 # Sprint 3 Retrospective (11/14/2024)
+
+**Date:** 12/05/2024 (previously 11/14/2024)
+
 Participants: Aminah, Amna, Kleant
 
 **What Went Well:**
