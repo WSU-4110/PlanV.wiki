@@ -1,4 +1,4 @@
-PlanV is a travel planning application that allows users to organize their trips all in one place. Key features include:
+# PlanV is a travel planning application that allows users to organize their trips all in one place. Key features include:
 * Viewing distance, weather, and flight details for desired destinations.
 * Generating hotel recommendations.
 * Storing flight documents securely.
@@ -12,8 +12,11 @@ PlanV is a travel planning application that allows users to organize their trips
 [Sprint Retrospective](https://github.com/WSU-4110/PlanV/wiki/Sprint-Retrospective)
 
 
-Team: 
+# Team: 
+
 Aminah (hm3480@wayne.edu)
+
 Amna (hc9090@wayne.edu)
+
 Kleant (hf0218@wayne.edu)
 
