@@ -1,9 +1,12 @@
 # Sprint 1
-Participants: Aminah, Amna, Kleant 
+**Participants:** Aminah, Amna, Kleant 
+
 **Date:** 09/05/2024 - 10/03/2024
+
 **Goals:**
 * Define initial roles and features to implement.
 * Begin the initial setup of the app.
+
 **Roles:**
 * Aminah:
     * Backend: Set up Create Account, Login, and Forgot Password features.
@@ -16,12 +19,15 @@ Participants: Aminah, Amna, Kleant 
     * Brainstormed new features.
 
 # Sprint 2
-Participants: Aminah, Amna, Kleant 
+**Participants:** Aminah, Amna, Kleant 
+
 **Date:** 10/04/2024 - 10/24/2024
+
 # Goals:
 * Discuss and review new features.
 * Assign roles for feature development.
 * Begin researching Booking API and Maps API.
+
 Roles:
 * Aminah:
     * Frontend UI: Developed UI for the Booking Screen and a new Home Page.
@@ -36,12 +42,15 @@ Roles:
     * Ensured Android compatibility.
 
 # Sprint 3
-Participants: Aminah, Amna, Kleant 
+**Participants:** Aminah, Amna, Kleant 
+
 **Date:** 10/25/2024 - 12/05/2024 (previously 11/14/2024)
+
 **Goals:**
 * Adapt the application to Android as the primary platform.
 * Identify features to omit and prioritize bug fixes.
 * Identify features to enhance or add.
+
 **Roles:**
 * Aminah:
     * Finalized the Booking Screen and its search results.
