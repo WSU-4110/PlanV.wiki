@@ -20,10 +20,9 @@
 
 # Sprint 2
 **Participants:** Aminah, Amna, Kleant 
-
 **Date:** 10/04/2024 - 10/24/2024
 
-# Goals:
+**Goals:**
 * Discuss and review new features.
 * Assign roles for feature development.
 * Begin researching Booking API and Maps API.
