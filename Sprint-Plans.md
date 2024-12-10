@@ -20,6 +20,7 @@
 
 # Sprint 2
 **Participants:** Aminah, Amna, Kleant 
+
 **Date:** 10/04/2024 - 10/24/2024
 
 **Goals:**
