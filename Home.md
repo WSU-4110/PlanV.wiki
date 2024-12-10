@@ -1,4 +1,4 @@
-# PlanV 
+# Welcome to the PlanV wiki!
 PlanV is a travel planning application that allows users to organize their trips all in one place. Key features include:
 * Viewing distance, weather, and flight details for desired destinations.
 * Generating hotel recommendations.
