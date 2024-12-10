@@ -20,7 +20,7 @@
 
 **Date:** 10/24/2024
 
-Participants: Aminah, Amna, Kleant
+**Participants:** Aminah, Amna, Kleant
 
 **What Went Well:**
 * Made significant progress on many screens (Booking, Weather, Settings)
@@ -38,7 +38,7 @@ Participants: Aminah, Amna, Kleant
 
 **Date:** 12/05/2024 (previously 11/14/2024)
 
-Participants: Aminah, Amna, Kleant
+**Participants:** Aminah, Amna, Kleant
 
 **What Went Well:**
 * Completed the most critical features.
