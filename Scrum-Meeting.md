@@ -1,6 +1,7 @@
 ## **SPRINT 1:**
 # Meeting #1 (09/05/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Introduced the project to the team.
 * Discussed future plans and overall project goals.
@@ -11,6 +12,7 @@ Goals for Next Meeting:
 
 # Meeting #2 (09/12/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Created the PowerPoint for the first presentation.
 * Worked on understanding the app's features and proposed new ones.
@@ -21,6 +23,7 @@ Goals for Next Meeting:
 
 # Meeting #3 (09/19/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Worked on the second assignment.
 * Created functional and non-functional requirements for the application.
@@ -30,6 +33,7 @@ Goals for Next Meeting:
 
 # Meeting #4 (09/26/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Designed the app logo and developed the login features.
 * Worked on the UML assignment.
@@ -39,6 +43,7 @@ Goals for Next Meeting:
 
 # Meeting #5 (10/03/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Researched and selected booking APIs suitable for the app’s needs.
 * Opted for a flight and hotel search engine.
@@ -49,6 +54,7 @@ Goals for Next Meeting:
 ## **SPRINT 2:**
 # Meeting #6 (10/10/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Recapped recent progress and finalized tasks for the booking screen.
 * Assigned roles for UML Part 2.
@@ -57,6 +63,7 @@ Goals for Next Meeting:
 
 # Meeting #7 (10/17/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Developed the basic booking screen and reviewed its features with the team.
 * Revised the homepage to include more images.
@@ -66,6 +73,7 @@ Goals for Next Meeting:
 
 # Meeting #8 (10/24/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Explored ways to make the app cross-platform for Android and iOS.
 * Finalized the booking screen and logout functionality.
@@ -76,6 +84,7 @@ Goals for Next Meeting:
 ## **SPRINT 3:**
 # Meeting #9 (10/31/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Discussed improvements to the login screen.
 * Attempted a gradient design, but reverted due to an iOS bug.
@@ -85,6 +94,7 @@ Goals for Next Meeting:
 
 # Meeting #10 (11/07/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Fixed a Firestore bug in settings.
 * Added multiple functions to the settings menu.
@@ -94,6 +104,7 @@ Goals for Next Meeting:
 
 # Meeting #11 (11/14/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Rehearsed for the presentation.
 * Finalized some work and identified improvements for screens:
@@ -106,6 +117,7 @@ Goals for Next Meeting:
 
 # Meeting #12 (11/21/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Set final goals and updated features.
 * Assigned final roles:
@@ -117,6 +129,7 @@ Goals for Next Meeting:
 
 # Meeting #13 (12/03/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Completed and revised unit tests.
 * Reviewed and improved code quality.
@@ -126,6 +139,7 @@ Goals for Next Meeting:
 
 # Meeting #14 (12/04/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Fixed the logout button and cross-platform issues.
 * Verified maps and payment features on Android.
@@ -134,6 +148,7 @@ Goals for Next Meeting:
 
 # Meeting #15 (12/05/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Reviewed all features to ensure functionality.
 * Fixed bugs on the homepage and corrected unit tests.
@@ -143,6 +158,7 @@ Goals for Next Meeting:
 
 # Meeting #16 (12/10/2024)
 Participants: Aminah, Amna, Kleant
+
 Accomplishments:
 * Finalized all work and closed all issues.
 * Created a project wiki, README, and updated documentation.
